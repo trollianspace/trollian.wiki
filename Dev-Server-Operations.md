@@ -4,7 +4,6 @@ This guide will assume you already have login information for the server.
 The only thing you need to access the Trollian server is Git Bash, a program that comes prepackaged with Git. You can download it [here](https://git-scm.com/downloads). Default options in the installer should be fine, though it is recommended you choose Nano as the text editor.
 
 # Connecting to the Server
-## Logging In
 Trollian uses ssh for server access. To connect, open Git Bash and enter the following command, where username is the username you were given for the server.
 
 `ssh username@dev.trollian.space`
